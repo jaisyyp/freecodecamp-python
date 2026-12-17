@@ -6,6 +6,7 @@ A complete archive of my **workshops**, **labs**, and **certification projects**
 
 # 📊 Progress Tracker
    Workshop 1 - Build a Report Card Printer - ✅ Completed
+   
    Workshop 2 - Build an Employee Profile Generator - ✅ Completed
 
 
