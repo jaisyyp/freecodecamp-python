@@ -12,4 +12,5 @@ A complete archive of my **workshops**, **labs**, and **certification projects**
 
 # 🛠️ Tech & Tools 
 Language: Python 3
+
 Environment: Online Python Compiler / freeCodeCamp Sandbox
