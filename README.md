@@ -5,9 +5,9 @@ My solutions, workshops, labs, and certification projects from freeCodeCamp's Py
 A complete archive of my **workshops**, **labs**, and **certification projects** from the [freeCodeCamp](https://www.freecodecamp.org/) Python course.
 
 # 📊 Progress Tracker
-   Workshop 1 - Build a Report Card Printer - ✅ Completed
+   Workshop 1 - Build a Report Card Printer - ✅ Completed(.report_card.py)
    
-   Workshop 2 - Build an Employee Profile Generator - ✅ Completed (employee_profile.py)
+   Workshop 2 - Build an Employee Profile Generator - ✅ Completed (.employee_profile.py)
 
 
 # 🛠️ Tech & Tools 
